@@ -1,0 +1,45 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE/editor
+.idea/
+.vscode/
+
+# Logs and outputs
+*.log
+logs/
+results/
+wandb/
+
+# ML checkpoints and weights
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Build/artifact/cache
+build/
+dist/
+.cache/
+.pytest_cache/
+.mypy_cache/
+
+# Isaac/Omniverse caches
+.omniverse/
+.kit/
+
+# Large binaries and archives
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+*.bin
+*.exe
+*.dll
